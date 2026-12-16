@@ -1,4 +1,4 @@
-"""Weekly updater: add new papers from PubMed and ORCID to data/publications.json.
+"""Quarterly updater: add new papers from PubMed and ORCID to data/publications.json.
 
 - New PubMed records for the author query are added with an automatic topic guess.
 - Entries marked "Advance online publication" get volume/issue/pages once PubMed has them.

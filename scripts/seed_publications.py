@@ -1,7 +1,7 @@
 """One-off seed of data/publications.json from the December 2026 Google Site list.
 
 Data taken from PubMed records (plus two non-PubMed items). Kept for reference;
-the weekly updater (update_publications.py) maintains the file from here on.
+the quarterly updater (update_publications.py) maintains the file from here on.
 """
 import json, pathlib
 

@@ -2,7 +2,7 @@ name: Update publications and publish site
 
 on:
   schedule:
-    - cron: "23 1 * * 1"   # every Monday, 08:23 Bangkok time
+    - cron: "23 1 15 3,6,9,12 *"   # quarterly: 15 Mar, Jun, Sep, Dec at 08:23 Bangkok time
   push:
     branches: [main]
   workflow_dispatch: {}
