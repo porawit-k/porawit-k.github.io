@@ -213,7 +213,7 @@ def page(lang):
 <section id="patients" class="band pat">
 <div class="wrap two">
 <div><h2>{u['patients']}</h2><p class="muted">{u['patients_intro']}</p></div>
-<div><p class="k">{u['patients_lead']}</p><ul class="care">{care}</ul><p class="muted">{u['patients_note']}</p></div>
+<div><p class="k">{u['patients_lead']}</p><ul class="care">{care}</ul></div>
 </div>
 </section>
 <section id="research" class="band">
