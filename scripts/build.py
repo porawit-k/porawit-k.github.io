@@ -8,6 +8,8 @@ import datetime, html, json, os, pathlib, shutil
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DIST = ROOT / "dist"
 S = json.loads((ROOT / "data/site.json").read_text(encoding="utf-8"))
+import hashlib
+PV = hashlib.md5((ROOT / "assets/portrait.jpg").read_bytes()).hexdigest()[:8]  # cache-buster for the photo
 ICONS = json.loads((ROOT / "scripts/icons.json").read_text(encoding="utf-8"))  # logos from Simple Icons (simpleicons.org)
 PUBS = json.loads((ROOT / "data/publications.json").read_text(encoding="utf-8"))
 SITE_URL = (os.environ.get("SITE_URL") or S.get("site_url") or "").rstrip("/")
@@ -144,7 +146,7 @@ def page(lang):
                  f'<link rel="alternate" hreflang="th" href="{e(SITE_URL)}/th/">'
                  f'<link rel="alternate" hreflang="x-default" href="{e(SITE_URL)}/">'
                  f'<meta property="og:url" content="{e(here)}">'
-                 f'<meta property="og:image" content="{e(SITE_URL)}/assets/portrait.jpg">')
+                 f'<meta property="og:image" content="{e(SITE_URL)}/assets/portrait.jpg?v={PV}">')
     ld = {
         "@context": "https://schema.org", "@type": "Person",
         "name": S["name"]["en"], "alternateName": [S["name"]["th"], "อ.ทพ.ดร. ปรวิชญ์ กำเนิดบุญ", "อ.ทพ.ดร.ปรวิชญ์ กำเนิดบุญ", "Porawit K."],
@@ -157,7 +159,7 @@ def page(lang):
     }
     if SITE_URL:
         ld["url"] = SITE_URL + "/"
-        ld["image"] = SITE_URL + "/assets/portrait.jpg"
+        ld["image"] = SITE_URL + "/assets/portrait.jpg?v=" + PV
     nav = "".join(f'<a href="#{k}">{e(v)}</a>' for k, v in u["nav"])
     chips = f'<button type="button" class="chip on" data-f="all">{u["all"]} <span>{len(pubs)}</span></button>' + "".join(
         f'<button type="button" class="chip" data-f="{k}">{e(T(S["topics"][k]))} <span>{counts[k]}</span></button>' for k in ORDER if counts[k])
@@ -209,7 +211,7 @@ def page(lang):
 <p class="bio">{para}</p>
 <div class="links">{links}</div>
 </div>
-<figure class="ph"><img src="{'../' if lang == 'th' else ''}assets/portrait.jpg" width="720" height="720" alt="{e(full)}"></figure>
+<figure class="ph"><img src="{'../' if lang == 'th' else ''}assets/portrait.jpg?v={PV}" width="720" height="720" alt="{e(full)}"></figure>
 </div>
 <div class="wrap stats">
 <div><b>{len(pubs)}</b>{u['n_pubs']}</div>
