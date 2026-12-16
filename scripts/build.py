@@ -197,7 +197,7 @@ def page(lang):
 <div class="wrap hero-in">
 <div class="intro">
 <p class="aff">{e(T(S['affiliation']))}</p>
-<h1>{e(name)}<span>{e(S['title'][lang]) if lang == 'en' else ''}</span></h1>
+<h1>{e(name) + '<span>' + e(S['title']['en']) + '</span>' if lang == 'en' else e(S['title']['th'] + ' ' + name)}</h1>
 <p class="alt">{e(S['title']['th'] + ' ' + other_name if lang == 'en' else S['name']['en'] + ', DDS, PhD')}</p>
 <p class="lead">{e(T(S['lead']))}</p>
 <p class="bio">{para}</p>
