@@ -207,7 +207,6 @@ def page(lang):
 </div>
 <div class="wrap stats">
 <div><b>{len(pubs)}</b>{u['n_pubs']}</div>
-<div><b>{n_first}</b>{u['n_first']}</div>
 <div><b>{since_label}</b>{u['n_since']}</div>
 </div>
 </section>
