@@ -100,10 +100,10 @@ def implant_svg(lang):
 <pattern id="gr" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#ffffff" stroke-opacity=".12"/></pattern>
 <clipPath id="cc"><circle cx="210" cy="230" r="200"/></clipPath>
 </defs>
-<circle cx="210" cy="230" r="200" fill="#0b4652"/>
+<circle cx="210" cy="230" r="200" fill="var(--circ)"/>
 <g clip-path="url(#cc)">
 <rect width="420" height="460" fill="url(#gr)"/>
-<path d="M0 262 C90 236 140 250 210 246 C290 242 340 232 420 256 V460 H0Z" fill="#e0457b" opacity=".85"/>
+<path d="M0 262 C90 236 140 250 210 246 C290 242 340 232 420 256 V460 H0Z" fill="var(--pink)" opacity=".85"/>
 <path d="M0 292 C100 272 150 282 210 280 C280 278 330 270 420 290 V460 H0Z" fill="url(#bn)"/>
 <g fill="#d9a88d" opacity=".55"><circle cx="70" cy="340" r="9"/><circle cx="120" cy="392" r="6"/><circle cx="320" cy="350" r="10"/><circle cx="350" cy="410" r="7"/><circle cx="96" cy="430" r="11"/><circle cx="300" cy="436" r="8"/></g>
 <g>
@@ -174,7 +174,7 @@ def page(lang):
     css = (ROOT / "scripts/style.css").read_text(encoding="utf-8")
     js = (ROOT / "scripts/site.js").read_text(encoding="utf-8")
     return f'''<!DOCTYPE html>
-<html lang="{lang}">
+<html lang="{lang}" data-palette="{e(S.get('palette', 'teal'))}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
