@@ -240,7 +240,6 @@ def page(lang):
 <footer id="contact" class="band foot">
 <div class="wrap">
 <h2>{u['contact']}</h2>
-<p class="mail">{u['email']}: <a href="mailto:{e(S['email'])}">{e(S['email'])}</a></p>
 <div class="links">{links}</div>
 <p class="small">{u['updated']}: {fmt_date(TODAY, lang)}, {u['auto']}. · <a href="{e(S['old_site'])}">{u['old']}</a> · <a href="{u['other_href']}" hreflang="{u['other']}">{u['other_label']}</a></p>
 </div>
