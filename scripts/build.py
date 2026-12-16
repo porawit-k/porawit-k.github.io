@@ -133,7 +133,7 @@ def page(lang):
     since = min(int(p["year"]) for p in pubs)
     since_label = since + 543 if lang == "th" else since
     name, other_name = T(S["name"]), S["name"]["th" if lang == "en" else "en"]
-    full = f"{S['name']['en']}, DDS, PhD" if lang == "en" else f"{S['title']['th']}{S['name']['th']}"
+    full = f"{S['name']['en']}, DDS, PhD" if lang == "en" else f"{S['title']['th']} {S['name']['th']}"
     desc = f"{full} ({other_name}). {T(S['affiliation'])}. {u['desc_tail']}"
     here = f"{SITE_URL}/" + ("th/" if lang == "th" else "")
     canon = ""
@@ -145,7 +145,7 @@ def page(lang):
                  f'<meta property="og:url" content="{e(here)}">')
     ld = {
         "@context": "https://schema.org", "@type": "Person",
-        "name": S["name"]["en"], "alternateName": [S["name"]["th"], "อ.ทพ.ดร.ปรวิชญ์ กำเนิดบุญ", "Porawit K."],
+        "name": S["name"]["en"], "alternateName": [S["name"]["th"], "อ.ทพ.ดร. ปรวิชญ์ กำเนิดบุญ", "อ.ทพ.ดร.ปรวิชญ์ กำเนิดบุญ", "Porawit K."],
         "honorificSuffix": "DDS, PhD", "jobTitle": "Dentist and researcher",
         "worksFor": {"@type": "CollegeOrUniversity", "name": "Faculty of Dentistry, Chulalongkorn University"},
         "alumniOf": [{"@type": "CollegeOrUniversity", "name": "University of Zurich"}, {"@type": "CollegeOrUniversity", "name": "Chulalongkorn University"}],
@@ -198,7 +198,7 @@ def page(lang):
 <div class="intro">
 <p class="aff">{e(T(S['affiliation']))}</p>
 <h1>{e(name)}<span>{e(S['title'][lang]) if lang == 'en' else ''}</span></h1>
-<p class="alt">{e(other_name if lang == 'en' else S['name']['en'] + ', DDS, PhD')}</p>
+<p class="alt">{e(S['title']['th'] + ' ' + other_name if lang == 'en' else S['name']['en'] + ', DDS, PhD')}</p>
 <p class="lead">{e(T(S['lead']))}</p>
 <p class="bio">{para}</p>
 <div class="links">{links}</div>
