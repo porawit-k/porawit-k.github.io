@@ -142,7 +142,8 @@ def page(lang):
                  f'<link rel="alternate" hreflang="en" href="{e(SITE_URL)}/">'
                  f'<link rel="alternate" hreflang="th" href="{e(SITE_URL)}/th/">'
                  f'<link rel="alternate" hreflang="x-default" href="{e(SITE_URL)}/">'
-                 f'<meta property="og:url" content="{e(here)}">')
+                 f'<meta property="og:url" content="{e(here)}">'
+                 f'<meta property="og:image" content="{e(SITE_URL)}/assets/portrait.jpg">')
     ld = {
         "@context": "https://schema.org", "@type": "Person",
         "name": S["name"]["en"], "alternateName": [S["name"]["th"], "อ.ทพ.ดร. ปรวิชญ์ กำเนิดบุญ", "อ.ทพ.ดร.ปรวิชญ์ กำเนิดบุญ", "Porawit K."],
@@ -155,6 +156,7 @@ def page(lang):
     }
     if SITE_URL:
         ld["url"] = SITE_URL + "/"
+        ld["image"] = SITE_URL + "/assets/portrait.jpg"
     nav = "".join(f'<a href="#{k}">{e(v)}</a>' for k, v in u["nav"])
     chips = f'<button type="button" class="chip on" data-f="all">{u["all"]} <span>{len(pubs)}</span></button>' + "".join(
         f'<button type="button" class="chip" data-f="{k}">{e(T(S["topics"][k]))} <span>{counts[k]}</span></button>' for k in ORDER if counts[k])
@@ -203,7 +205,7 @@ def page(lang):
 <p class="bio">{para}</p>
 <div class="links">{links}</div>
 </div>
-{implant_svg(lang)}
+<figure class="ph"><img src="{'../' if lang == 'th' else ''}assets/portrait.jpg" width="720" height="720" alt="{e(full)}"></figure>
 </div>
 <div class="wrap stats">
 <div><b>{len(pubs)}</b>{u['n_pubs']}</div>
@@ -212,7 +214,7 @@ def page(lang):
 </section>
 <section id="patients" class="band pat">
 <div class="wrap two">
-<div><h2>{u['patients']}</h2><p class="pi">{e(T(S['care_intro']))}</p></div>
+<div><h2>{u['patients']}</h2><p class="pi">{e(T(S['care_intro']))}</p>{implant_svg(lang)}</div>
 <ul class="care">{care}</ul>
 </div>
 </section>
@@ -257,6 +259,7 @@ def main():
     (DIST / "index.html").write_text(page("en"), encoding="utf-8")
     (DIST / "th/index.html").write_text(page("th"), encoding="utf-8")
     (DIST / ".nojekyll").write_text("")
+    shutil.copytree(ROOT / "assets", DIST / "assets")
     if SITE_URL:
         d = TODAY.isoformat()
         (DIST / "sitemap.xml").write_text(
