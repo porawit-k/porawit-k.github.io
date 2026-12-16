@@ -8,6 +8,7 @@ import datetime, html, json, os, pathlib, shutil
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DIST = ROOT / "dist"
 S = json.loads((ROOT / "data/site.json").read_text(encoding="utf-8"))
+ICONS = json.loads((ROOT / "scripts/icons.json").read_text(encoding="utf-8"))  # logos from Simple Icons (simpleicons.org)
 PUBS = json.loads((ROOT / "data/publications.json").read_text(encoding="utf-8"))
 SITE_URL = (os.environ.get("SITE_URL") or S.get("site_url") or "").rstrip("/")
 TODAY = datetime.date.today()
@@ -168,7 +169,10 @@ def page(lang):
         for k in ORDER[:4])
     edu = "".join(f'<li><b>{e(T(x)[0])}</b><span>{e(T(x)[1])}</span>' + (f'<small>{e(T(x)[2])}</small>' if T(x)[2] else "") + "</li>" for x in S["education"])
     rev = "".join(f"<li>{e(j)}</li>" for j in S["reviewer"])
-    links = "".join(f'<a class="pl" href="{e(h)}">{e(n)}</a>' for n, h in S["links"])
+    def icon(n):
+        i = ICONS.get(n)
+        return f'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#{i["hex"]}" d="{i["d"]}"/></svg>' if i else ""
+    links = "".join(f'<a class="pl" href="{e(h)}">{icon(n)}{e(n)}</a>' for n, h in S["links"])
     care = "".join(f"<li><b>{e(t)}</b><span>{e(d)}</span></li>" for t, d in T(S["care"]))
     para = e(T(S["bio"]))
     css = (ROOT / "scripts/style.css").read_text(encoding="utf-8")

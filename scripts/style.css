@@ -110,3 +110,4 @@ h1 span{display:block;font-size:.42em;font-weight:600;color:var(--hi);margin-top
 [data-palette=paper] .chip.on span{color:#d4daf7}
 [data-palette=paper] .stats div:first-child b{color:var(--acc2)}
 :root[data-palette=paper]{color-scheme:light!important}
+.pl{gap:8px}.pl svg{width:18px;height:18px;flex:none}.pl:hover svg path{fill:currentColor}
