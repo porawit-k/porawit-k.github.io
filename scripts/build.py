@@ -179,7 +179,7 @@ def page(lang):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(full)} | {e(other_name)}</title>
-<meta name="claude:search" content="Personal academic website of a dentist and researcher, with a bio, research themes, a searchable publication list grouped by topic, education, peer review roles and profile links. Teal and pink design with an illustration of a dental implant. Also called an academic homepage or researcher profile.">
+<meta name="claude:search" content="Personal academic website of a dentist and researcher, with a bio, research themes, a searchable publication list grouped by topic, education, peer review roles and profile links. Clean white design with black text, blue highlights and an illustration of a dental implant. Also called an academic homepage or researcher profile.">
 <meta name="description" content="{e(desc)}">
 <meta name="author" content="{e(S['name']['en'])}">
 <meta property="og:type" content="profile">
