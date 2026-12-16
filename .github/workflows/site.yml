@@ -1,0 +1,61 @@
+name: Update publications and publish site
+
+on:
+  schedule:
+    - cron: "23 1 * * 1"   # every Monday, 08:23 Bangkok time
+  push:
+    branches: [main]
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+  issues: write
+
+concurrency:
+  group: site
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check PubMed and ORCID for new papers
+        id: update
+        if: github.event_name != 'push'
+        run: python scripts/update_publications.py
+      - name: Save the updated list
+        if: steps.update.outputs.changed == 'true'
+        run: |
+          git config user.name "publication-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/publications.json
+          git commit -m "Add new publications from PubMed/ORCID"
+          git push
+      - name: Tell the owner (GitHub sends an email for new issues)
+        if: steps.update.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue create --title "Website: publication list updated $(date +%F)" --body-file changes.md
+      - name: Build pages
+        run: python scripts/build.py
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
