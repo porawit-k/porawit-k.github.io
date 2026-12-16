@@ -167,7 +167,7 @@ def page(lang):
     edu = "".join(f'<li><b>{e(T(x)[0])}</b><span>{e(T(x)[1])}</span>' + (f'<small>{e(T(x)[2])}</small>' if T(x)[2] else "") + "</li>" for x in S["education"])
     rev = "".join(f"<li>{e(j)}</li>" for j in S["reviewer"])
     links = "".join(f'<a class="pl" href="{e(h)}">{e(n)}</a>' for n, h in S["links"])
-    care = "".join(f"<li>{e(c)}</li>" for c in T(S["care"]))
+    care = "".join(f"<li><b>{e(t)}</b><span>{e(d)}</span></li>" for t, d in T(S["care"]))
     para = e(T(S["bio"]))
     css = (ROOT / "scripts/style.css").read_text(encoding="utf-8")
     js = (ROOT / "scripts/site.js").read_text(encoding="utf-8")
@@ -212,8 +212,8 @@ def page(lang):
 </section>
 <section id="patients" class="band pat">
 <div class="wrap two">
-<div><h2>{u['patients']}</h2><p class="muted">{u['patients_intro']}</p></div>
-<div><p class="k">{u['patients_lead']}</p><ul class="care">{care}</ul></div>
+<div><h2>{u['patients']}</h2><p class="pi">{e(T(S['care_intro']))}</p></div>
+<ul class="care">{care}</ul>
 </div>
 </section>
 <section id="research" class="band">

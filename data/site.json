@@ -1,8 +1,14 @@
 {
  "site_url": "",
  "old_site": "https://sites.google.com/view/porawit-k/about",
- "name": {"en": "Porawit Kamnoedboon", "th": "ปรวิชญ์ กำเนิดบุญ"},
- "title": {"en": "DDS, PhD", "th": "อ.ทพ.ดร."},
+ "name": {
+  "en": "Porawit Kamnoedboon",
+  "th": "ปรวิชญ์ กำเนิดบุญ"
+ },
+ "title": {
+  "en": "DDS, PhD",
+  "th": "อ.ทพ.ดร."
+ },
  "affiliation": {
   "en": "Faculty of Dentistry, Chulalongkorn University, Bangkok, Thailand",
   "th": "คณะทันตแพทยศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย กรุงเทพฯ"
@@ -16,35 +22,139 @@
   "th": "ให้การรักษาผู้ป่วยโดยผสานเทคโนโลยีและเทคนิคที่ทันสมัยเข้ากับหลักฐานทางวิทยาศาสตร์ และทำงานวิจัยเพื่อพัฒนาการรักษาในสามด้านหลัก ได้แก่ ทันตกรรมรากเทียม ทันตกรรมผู้สูงอายุ และทันตกรรมดิจิทัล ซึ่งใช้ระบบ CAD-CAM และขั้นตอนการทำงานแบบดิจิทัลเพื่อการวินิจฉัยและการรักษาที่แม่นยำ งานวิจัยครอบคลุมทั้งการทบทวนวรรณกรรมอย่างเป็นระบบ การศึกษาทางคลินิก และการศึกษาในห้องปฏิบัติการ เพื่อนำความรู้ใหม่มาสู่การดูแลผู้ป่วยในชีวิตจริง"
  },
  "care": {
-  "en": ["Dental implants", "Complete dentures, including CAD-CAM and 3D-printed dentures", "Dental care for older adults and patients with special needs", "Digital dentistry: intraoral scanning and digital workflows"],
-  "th": ["รากฟันเทียม", "ฟันเทียมทั้งปาก รวมถึงฟันเทียมระบบ CAD-CAM และการพิมพ์สามมิติ", "ทันตกรรมสำหรับผู้สูงอายุและผู้ป่วยที่ต้องการการดูแลพิเศษ", "ทันตกรรมดิจิทัล เช่น การสแกนในช่องปากและขั้นตอนการทำงานแบบดิจิทัล"]
+  "th": [
+   [
+    "วิทยาการรากเทียม (Implantology)",
+    "การวางแผนและให้การรักษาด้วยรากเทียม เพื่อทดแทนฟันที่สูญเสียไป ฟื้นฟูประสิทธิภาพการบดเคี้ยวและคุณภาพชีวิต"
+   ],
+   [
+    "ทันตกรรมผู้สูงอายุ (Gerodontology)",
+    "การดูแลรักษาและฟื้นฟูสุขภาพช่องปากแบบองค์รวม ที่ออกแบบเฉพาะสำหรับข้อจำกัดและความต้องการของผู้ป่วยสูงวัย"
+   ],
+   [
+    "ทันตกรรมดิจิทัล (Digital Dentistry)",
+    "การนำเทคโนโลยี CAD-CAM และกระบวนการทางดิจิทัลมาใช้ในคลินิก เพื่อการวินิจฉัยและการรักษาที่มีความแม่นยำสูง มีประสิทธิภาพ"
+   ]
+  ],
+  "en": [
+   [
+    "Implantology",
+    "Planning and providing implant treatment to replace lost teeth, restoring chewing function and quality of life."
+   ],
+   [
+    "Gerodontology",
+    "Holistic oral health care and rehabilitation, designed around the limitations and needs of older patients."
+   ],
+   [
+    "Digital dentistry",
+    "Using CAD-CAM technology and digital workflows in the clinic for highly accurate and efficient diagnosis and treatment."
+   ]
+  ]
  },
  "education": [
-  {"en": ["PhD in Biomedicine", "University of Zurich, Switzerland", "Center for Dental Medicine: Clinic of General-, Special Care- and Geriatric Dentistry; Oral Biotechnology & Bioengineering"],
-   "th": ["ปรัชญาดุษฎีบัณฑิต (ชีวเวชศาสตร์)", "มหาวิทยาลัยซูริก สวิตเซอร์แลนด์", "ศูนย์ทันตแพทยศาสตร์ คลินิกทันตกรรมทั่วไป ผู้ป่วยพิเศษ และผู้สูงอายุ และหน่วยเทคโนโลยีชีวภาพช่องปาก"]},
-  {"en": ["Certificate of Advanced Studies in Oral Implantology", "University of Zurich, Switzerland", ""],
-   "th": ["ประกาศนียบัตรขั้นสูงด้านทันตกรรมรากเทียม", "มหาวิทยาลัยซูริก สวิตเซอร์แลนด์", ""]},
-  {"en": ["Doctor of Dental Surgery (Honours)", "Chulalongkorn University, Thailand", "Faculty of Dentistry"],
-   "th": ["ทันตแพทยศาสตรบัณฑิต (เกียรตินิยม)", "จุฬาลงกรณ์มหาวิทยาลัย", "คณะทันตแพทยศาสตร์"]}
+  {
+   "en": [
+    "PhD in Biomedicine",
+    "University of Zurich, Switzerland",
+    "Center for Dental Medicine: Clinic of General-, Special Care- and Geriatric Dentistry; Oral Biotechnology & Bioengineering"
+   ],
+   "th": [
+    "ปรัชญาดุษฎีบัณฑิต (ชีวเวชศาสตร์)",
+    "มหาวิทยาลัยซูริก สวิตเซอร์แลนด์",
+    "ศูนย์ทันตแพทยศาสตร์ คลินิกทันตกรรมทั่วไป ผู้ป่วยพิเศษ และผู้สูงอายุ และหน่วยเทคโนโลยีชีวภาพช่องปาก"
+   ]
+  },
+  {
+   "en": [
+    "Certificate of Advanced Studies in Oral Implantology",
+    "University of Zurich, Switzerland",
+    ""
+   ],
+   "th": [
+    "ประกาศนียบัตรขั้นสูงด้านทันตกรรมรากเทียม",
+    "มหาวิทยาลัยซูริก สวิตเซอร์แลนด์",
+    ""
+   ]
+  },
+  {
+   "en": [
+    "Doctor of Dental Surgery (Honours)",
+    "Chulalongkorn University, Thailand",
+    "Faculty of Dentistry"
+   ],
+   "th": [
+    "ทันตแพทยศาสตรบัณฑิต (เกียรตินิยม)",
+    "จุฬาลงกรณ์มหาวิทยาลัย",
+    "คณะทันตแพทยศาสตร์"
+   ]
+  }
  ],
- "reviewer": ["Journal of Dentistry", "European Journal of Dentistry", "European Journal of General Dentistry", "Journal of Oral Rehabilitation", "Journal of Oral Science", "Special Care in Dentistry", "International Journal of Adhesion and Adhesives"],
+ "reviewer": [
+  "Journal of Dentistry",
+  "European Journal of Dentistry",
+  "European Journal of General Dentistry",
+  "Journal of Oral Rehabilitation",
+  "Journal of Oral Science",
+  "Special Care in Dentistry",
+  "International Journal of Adhesion and Adhesives"
+ ],
  "links": [
-  ["ORCID", "https://orcid.org/0000-0001-9916-9807"],
-  ["Google Scholar", "https://scholar.google.com/citations?user=otZIEM0AAAAJ&hl=en"],
-  ["ResearchGate", "https://www.researchgate.net/profile/Porawit-Kamnoedboon"],
-  ["Scopus", "https://www.scopus.com/authid/detail.uri?authorId=57218855471"],
-  ["PubMed", "https://pubmed.ncbi.nlm.nih.gov/?term=Kamnoedboon%2C+Porawit%5BAuthor%5D&sort=date"],
-  ["Web of Science", "https://www.webofscience.com/wos/author/record/KLD-9507-2024"],
-  ["Facebook", "https://www.facebook.com/profile.php?id=100091882074986"]
+  [
+   "ORCID",
+   "https://orcid.org/0000-0001-9916-9807"
+  ],
+  [
+   "Google Scholar",
+   "https://scholar.google.com/citations?user=otZIEM0AAAAJ&hl=en"
+  ],
+  [
+   "ResearchGate",
+   "https://www.researchgate.net/profile/Porawit-Kamnoedboon"
+  ],
+  [
+   "Scopus",
+   "https://www.scopus.com/authid/detail.uri?authorId=57218855471"
+  ],
+  [
+   "PubMed",
+   "https://pubmed.ncbi.nlm.nih.gov/?term=Kamnoedboon%2C+Porawit%5BAuthor%5D&sort=date"
+  ],
+  [
+   "Web of Science",
+   "https://www.webofscience.com/wos/author/record/KLD-9507-2024"
+  ],
+  [
+   "Facebook",
+   "https://www.facebook.com/profile.php?id=100091882074986"
+  ]
  ],
  "email": "porawit.pc@gmail.com",
  "orcid": "0000-0001-9916-9807",
  "pubmed_query": "Kamnoedboon P[Author]",
  "topics": {
-  "implant": {"en": "Implantology", "th": "ทันตกรรมรากเทียม"},
-  "digital": {"en": "Digital dentistry and prosthodontics", "th": "ทันตกรรมดิจิทัลและทันตกรรมประดิษฐ์"},
-  "gero": {"en": "Gerodontology and special care", "th": "ทันตกรรมผู้สูงอายุและผู้ป่วยพิเศษ"},
-  "bio": {"en": "Biomaterials and tissue engineering", "th": "ชีววัสดุและวิศวกรรมเนื้อเยื่อ"},
-  "misc": {"en": "Other work", "th": "ผลงานอื่น ๆ"}
+  "implant": {
+   "en": "Implantology",
+   "th": "ทันตกรรมรากเทียม"
+  },
+  "digital": {
+   "en": "Digital dentistry and prosthodontics",
+   "th": "ทันตกรรมดิจิทัลและทันตกรรมประดิษฐ์"
+  },
+  "gero": {
+   "en": "Gerodontology and special care",
+   "th": "ทันตกรรมผู้สูงอายุและผู้ป่วยพิเศษ"
+  },
+  "bio": {
+   "en": "Biomaterials and tissue engineering",
+   "th": "ชีววัสดุและวิศวกรรมเนื้อเยื่อ"
+  },
+  "misc": {
+   "en": "Other work",
+   "th": "ผลงานอื่น ๆ"
+  }
+ },
+ "care_intro": {
+  "th": "อ.ทพ.ดร.ปรวิชญ์ กำเนิดบุญ มุ่งมั่นให้การดูแลรักษาผู้ป่วย โดยผสานเทคโนโลยีและวิทยาการสมัยใหม่มาประยุกต์ใช้ พร้อมขับเคลื่อนงานวิจัยเพื่อยกระดับการรักษาใน 3 สาขาหลัก ได้แก่:",
+  "en": "Dr. Porawit Kamnoedboon is committed to patient care that applies modern technology and science, while driving research to improve treatment in three main areas:"
  }
 }
