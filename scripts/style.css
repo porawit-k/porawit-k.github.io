@@ -20,6 +20,7 @@ h2{font-size:clamp(28px,3.4vw,40px);font-weight:800;margin-bottom:18px}
 .top a{text-decoration:none;padding:10px 12px;border-radius:8px;font-size:15px;white-space:nowrap;color:#d8eaed}
 .top a:hover{background:#ffffff14;color:#fff}
 .top .me{font-family:Manrope,sans-serif;font-weight:800;color:#fff;margin-right:auto;padding-left:0}
+.top .me span{font-family:"IBM Plex Sans Thai",sans-serif;font-weight:600;color:#9fd3dc}
 .top .lang{border:1px solid #ffffff55;margin-left:8px}
 .hero{background:var(--deep);color:#fff;padding-top:clamp(28px,4vw,56px)}
 .hero-in{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,56px);align-items:center}
@@ -79,5 +80,6 @@ h1 span{display:block;font-size:.42em;font-weight:600;color:#9fd3dc;margin-top:8
 .mail a{color:#ff8db5;font-weight:600}
 .foot .links{margin:14px 0 22px}
 .small{font-size:14px;color:#a9c6cc}.small a{color:#d8eaed}
-@media(max-width:900px){.hero-in{grid-template-columns:minmax(0,1fr)}.art{max-width:320px;order:-1}.themes{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:minmax(0,1fr)}.top .me{display:none}}
+@media(max-width:900px){.hero-in{grid-template-columns:minmax(0,1fr)}.art{max-width:320px;order:-1}.themes{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:minmax(0,1fr)}.top .me{display:none}
+@media(min-width:901px) and (max-width:1180px){.top .me span{display:none}}}
 @media(max-width:520px){.stats{gap:10px}.stats div{font-size:13.5px}.themes{grid-template-columns:minmax(0,1fr)}.tools{top:56px}}

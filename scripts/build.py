@@ -191,7 +191,7 @@ def page(lang):
 <style>{css}</style>
 </head>
 <body class="l-{lang}">
-<header class="top"><nav class="scroll"><a class="me" href="#about">{e(S['name']['en'])}</a>{nav}<a class="lang" href="{u['other_href']}" hreflang="{u['other']}" lang="{u['other']}">{u['other_label']}</a></nav></header>
+<header class="top"><nav class="scroll"><a class="me" href="#about">{e(S['name']['en'])} <span lang="th">({e(S['title']['th'])} {e(S['name']['th'])})</span></a>{nav}<a class="lang" href="{u['other_href']}" hreflang="{u['other']}" lang="{u['other']}">{u['other_label']}</a></nav></header>
 <main>
 <section id="about" class="hero band">
 <div class="wrap hero-in">
